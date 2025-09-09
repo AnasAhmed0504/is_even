@@ -14,7 +14,7 @@ else:
         print('This is a great number.')
 
     else:
-        if digit1 or digit2 or digit3 % 2 == 1:
+        if any( d % 2 == 1 for d in (digit1, digit2, digit3)):
             print('This is a good number.')
 
         else:
